@@ -1,0 +1,7 @@
+contigs_read 300
+genes 647
+contigs_with_shifted_genes 51
+contigs_showing {'TCT/TCC': 3}
+each_triplet {'TCT': {'used': 18, 'adds': 898.0, 'verdict': 'pass'}, 'TCC': {'used': 2, 'adds': 49.0, 'verdict': 'not judged'}}
+verdict reproduced
+showing {'TCT/TCC': ['SRR35862876_213290', 'SRR35862876_327010', 'SRR35862876_286059']}
