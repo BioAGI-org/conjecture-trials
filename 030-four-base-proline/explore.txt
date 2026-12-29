@@ -1,0 +1,23 @@
+skip sp|Q37313|NU1M_DICDI 5 jumps
+skip sp|O21047|NU4M_DICDI 17 jumps
+skip sp|Q37371|NU6M_ACACA 4 jumps
+skip sp|P46756|RT07_ACACA 12 jumps
+skip sp|Q34313|NU5M_DICDI 34 jumps
+skip sp|O21049|COX3_DICDI 12 jumps
+four-base codons used: {'TCTT': 5, 'TCTA': 10}
+reference residue at them: {'P': 13, 'Q': 1, 'I': 1}
+CCN triplets: {'CCA': 6, 'CCG': 1} aligned to {'P': 4, 'A': 1, 'I': 2}
+triplets read in frame: TCT 0 TCC 0 TCA 16 TCG 16
+GC 32%; TCT+[AGT] anywhere 164, TCC+[AGT] 118
+sp|Q37313|NU1M_DICDI strand -1 normal -411.0 TCT only 65.0
+sp|O21047|NU4M_DICDI strand -1 normal -636.0 TCT only -365.0
+sp|Q37378|CYB_ACACA strand -1 normal 543.0 TCT only 1015.0
+sp|O21048|NU2M_DICDI strand -1 normal 160.0 TCT only 334.0
+sp|O21273|NU3M_RECAM strand -1 normal 186.0 TCT only 241.0
+sp|P22237|NDUS3_DICDI strand -1 normal 159.0 TCT only 198.0
+sp|P46759|RT12_ACACA strand -1 normal 201.0 TCT only 201.0
+sp|Q37379|NU4LM_ACACA strand -1 normal 182.0 TCT only 182.0
+sp|Q37371|NU6M_ACACA strand -1 normal -294.0 TCT only -206.0
+sp|P46756|RT07_ACACA strand 1 normal -915.0 TCT only -831.0
+sp|Q34313|NU5M_DICDI strand 1 normal -2641.0 TCT only -2326.0
+sp|O21049|COX3_DICDI strand 1 normal -580.0 TCT only -505.0

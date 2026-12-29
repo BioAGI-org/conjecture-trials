@@ -1,0 +1,12 @@
+   contig=SRR12108688_276365 ref=sp|Q37313|NU1M_DICDI codons=685 normal=-411.0 normal_jumps=15 claim=112.0 claim_jumps=5 four_base=13 shuffled_max=-495.0
+   contig=SRR12108688_276365 ref=sp|Q37378|CYB_ACACA codons=323 normal=543.0 normal_jumps=7 claim=1015.0 claim_jumps=0 four_base=9 shuffled_max=31.0
+   contig=SRR12108688_276365 ref=sp|O21048|NU2M_DICDI codons=431 normal=160.0 normal_jumps=5 claim=334.0 claim_jumps=2 four_base=4 shuffled_max=-9.0
+   contig=SRR12108688_276365 ref=sp|O21273|NU3M_RECAM codons=116 normal=186.0 normal_jumps=1 claim=241.0 claim_jumps=0 four_base=1 shuffled_max=17.0
+   contig=SRR12108688_276365 ref=sp|P22237|NDUS3_DICDI codons=112 normal=159.0 normal_jumps=1 claim=198.0 claim_jumps=0 four_base=1 shuffled_max=13.0
+   contig=SRR12108688_276365 ref=sp|P46759|RT12_ACACA codons=76 normal=201.0 normal_jumps=0 claim=201.0 claim_jumps=0 four_base=0 shuffled_max=-1.0
+   contig=SRR12108688_276365 ref=sp|Q37379|NU4LM_ACACA codons=89 normal=182.0 normal_jumps=0 claim=182.0 claim_jumps=0 four_base=0 shuffled_max=7.0
+testable 2
+top_triplets [('TCT', 1216.0), ('ATA', 538.0), ('TTT', 524.0), ('TAT', 492.0), ('AGT', 459.0), ('TTA', 442.0), ('GGT', 422.0), ('TGT', 413.0)]
+best_residues {'TCT': [('P', 1216.0), ('A', 1071.0), ('Q', 1070.0)], 'TCC': [('A', 1.0), ('C', 1.0), ('D', 1.0)]}
+marks {'M1_better_than_a_frameshift': True, 'M2_top_two_of_64': False, 'M3_proline_best_of_20': False, 'M4_beats_100_shuffles': True}
+passed False
