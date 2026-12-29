@@ -1,0 +1,242 @@
+{
+ "contigs_with_hits": 10,
+ "contigs_read": 10,
+ "genes": 10,
+ "shifted_genes": 10,
+ "used": {
+  "TCT": 13,
+  "TCC": 9
+ },
+ "top_triplets": [
+  [
+   "TTT",
+   1667.0
+  ],
+  [
+   "ATT",
+   1432.0
+  ],
+  [
+   "TTA",
+   1300.0
+  ],
+  [
+   "TAT",
+   1295.0
+  ],
+  [
+   "AAT",
+   874.0
+  ],
+  [
+   "ATA",
+   825.0
+  ],
+  [
+   "TAA",
+   761.0
+  ],
+  [
+   "AAA",
+   734.0
+  ]
+ ],
+ "best_residues": {
+  "TCT": [
+   [
+    "A",
+    459.0
+   ],
+   [
+    "C",
+    456.0
+   ],
+   [
+    "S",
+    456.0
+   ]
+  ],
+  "TCC": [
+   [
+    "P",
+    328.0
+   ],
+   [
+    "S",
+    279.0
+   ],
+   [
+    "A",
+    276.0
+   ]
+  ]
+ },
+ "M1_share": 0.7,
+ "M4_share": 1.0,
+ "triplet": {
+  "TCT": "fail",
+  "TCC": "fail"
+ },
+ "verdict": "not reproduced",
+ "rows": [
+  {
+   "contig": "cox2",
+   "ref": "sp|O21042|COX1_DICDI",
+   "start": 99,
+   "end": 823,
+   "strand": 1,
+   "normal": 389.0,
+   "normal_jumps": 7,
+   "claim": 431.0,
+   "claim_jumps": 6,
+   "four_base": {
+    "TCTA": 1
+   },
+   "shuffled_max": -282.0
+  },
+  {
+   "contig": "cox1",
+   "ref": "sp|Q37370|COX1_ACACA",
+   "start": 93,
+   "end": 1404,
+   "strand": 1,
+   "normal": 1349.0,
+   "normal_jumps": 11,
+   "claim": 1424.0,
+   "claim_jumps": 8,
+   "four_base": {
+    "TCTT": 1,
+    "TCTG": 1,
+    "TCCA": 1,
+    "TCTA": 1
+   },
+   "shuffled_max": -293.0
+  },
+  {
+   "contig": "cox3",
+   "ref": "sp|Q37374|COX3_ACACA",
+   "start": 89,
+   "end": 977,
+   "strand": 1,
+   "normal": 441.0,
+   "normal_jumps": 7,
+   "claim": 515.0,
+   "claim_jumps": 5,
+   "four_base": {
+    "TCTT": 1,
+    "TCTA": 1
+   },
+   "shuffled_max": -166.0
+  },
+  {
+   "contig": "nad7",
+   "ref": "sp|O21270|NDUS2_RECAM",
+   "start": 217,
+   "end": 1249,
+   "strand": 1,
+   "normal": 1111.0,
+   "normal_jumps": 6,
+   "claim": 1191.0,
+   "claim_jumps": 4,
+   "four_base": {
+    "TCTA": 1,
+    "TCTT": 1
+   },
+   "shuffled_max": -185.0
+  },
+  {
+   "contig": "cob",
+   "ref": "sp|Q37311|CYB_DICDI",
+   "start": 167,
+   "end": 1180,
+   "strand": 1,
+   "normal": 303.0,
+   "normal_jumps": 14,
+   "claim": 477.0,
+   "claim_jumps": 9,
+   "four_base": {
+    "TCCA": 2,
+    "TCCT": 2,
+    "TCTA": 1,
+    "TCTG": 1
+   },
+   "shuffled_max": -306.0
+  },
+  {
+   "contig": "nad5",
+   "ref": "sp|Q37372|NU5M_ACACA",
+   "start": 119,
+   "end": 2036,
+   "strand": 1,
+   "normal": 1012.0,
+   "normal_jumps": 13,
+   "claim": 1059.0,
+   "claim_jumps": 12,
+   "four_base": {
+    "TCCA": 1
+   },
+   "shuffled_max": -472.0
+  },
+  {
+   "contig": "nad4",
+   "ref": "sp|Q37375|NU4M_ACACA",
+   "start": 72,
+   "end": 1356,
+   "strand": 1,
+   "normal": 751.0,
+   "normal_jumps": 9,
+   "claim": 773.0,
+   "claim_jumps": 8,
+   "four_base": {
+    "TCCG": 1
+   },
+   "shuffled_max": -197.0
+  },
+  {
+   "contig": "nad1",
+   "ref": "sp|Q37381|NU1M_ACACA",
+   "start": 63,
+   "end": 999,
+   "strand": 1,
+   "normal": 462.0,
+   "normal_jumps": 8,
+   "claim": 537.0,
+   "claim_jumps": 6,
+   "four_base": {
+    "TCTA": 1,
+    "TCCG": 1
+   },
+   "shuffled_max": -245.0
+  },
+  {
+   "contig": "atp6",
+   "ref": "sp|Q37385|ATP6_ACACA",
+   "start": 277,
+   "end": 779,
+   "strand": 1,
+   "normal": 213.0,
+   "normal_jumps": 4,
+   "claim": 213.0,
+   "claim_jumps": 4,
+   "four_base": {},
+   "shuffled_max": -136.0
+  },
+  {
+   "contig": "nad2",
+   "ref": "sp|Q37376|NU2M_ACACA",
+   "start": 75,
+   "end": 1312,
+   "strand": 1,
+   "normal": 333.0,
+   "normal_jumps": 7,
+   "claim": 452.0,
+   "claim_jumps": 4,
+   "four_base": {
+    "TCCT": 1,
+    "TCTT": 1,
+    "TCTA": 1
+   },
+   "shuffled_max": -77.0
+  }
+ ]
+}

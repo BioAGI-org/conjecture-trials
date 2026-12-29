@@ -1,2 +1,3 @@
 *.zst
 __pycache__/
+*.long.fa

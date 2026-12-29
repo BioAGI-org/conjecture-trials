@@ -1,0 +1,11 @@
+contigs_with_hits 10
+contigs_read 10
+genes 12
+shifted_genes 0
+used {}
+top_triplets [('AAA', 0), ('AAC', 0), ('AAG', 0), ('AAT', 0), ('ACA', 0), ('ACC', 0), ('ACG', 0), ('ACT', 0)]
+best_residues {'TCT': [('A', 0), ('C', 0), ('D', 0)], 'TCC': [('A', 0), ('C', 0), ('D', 0)]}
+M1_share False
+M4_share False
+triplet {'TCT': 'not judged', 'TCC': 'not judged'}
+verdict no result

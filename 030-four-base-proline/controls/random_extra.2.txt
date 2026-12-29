@@ -1,0 +1,11 @@
+contigs_with_hits 10
+contigs_read 10
+genes 10
+shifted_genes 10
+used {'TCT': 13, 'TCC': 9}
+top_triplets [('TTT', 1667.0), ('ATT', 1432.0), ('TTA', 1300.0), ('TAT', 1295.0), ('AAT', 874.0), ('ATA', 825.0), ('TAA', 761.0), ('AAA', 734.0)]
+best_residues {'TCT': [('A', 459.0), ('C', 456.0), ('S', 456.0)], 'TCC': [('P', 328.0), ('S', 279.0), ('A', 276.0)]}
+M1_share 0.7
+M4_share 1.0
+triplet {'TCT': 'fail', 'TCC': 'fail'}
+verdict not reproduced

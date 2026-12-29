@@ -1,0 +1,234 @@
+{
+ "contigs_with_hits": 10,
+ "contigs_read": 10,
+ "genes": 11,
+ "shifted_genes": 10,
+ "used": {
+  "TCT": 14,
+  "TCC": 2
+ },
+ "top_triplets": [
+  [
+   "GGA",
+   4743.0
+  ],
+  [
+   "TTT",
+   1583.0
+  ],
+  [
+   "ATT",
+   1563.0
+  ],
+  [
+   "TTA",
+   1468.0
+  ],
+  [
+   "AAT",
+   1046.0
+  ],
+  [
+   "TAT",
+   1013.0
+  ],
+  [
+   "GTT",
+   902.0
+  ],
+  [
+   "AAA",
+   656.0
+  ]
+ ],
+ "best_residues": {
+  "TCT": [
+   [
+    "S",
+    430.0
+   ],
+   [
+    "T",
+    408.0
+   ],
+   [
+    "A",
+    407.0
+   ]
+  ],
+  "TCC": [
+   [
+    "P",
+    58.0
+   ],
+   [
+    "A",
+    42.0
+   ],
+   [
+    "D",
+    42.0
+   ]
+  ]
+ },
+ "M1_share": 0.5,
+ "M4_share": 1.0,
+ "triplet": {
+  "TCT": "fail",
+  "TCC": "not judged"
+ },
+ "verdict": "not reproduced",
+ "rows": [
+  {
+   "contig": "nad7",
+   "ref": "sp|O21270|NDUS2_RECAM",
+   "start": 69,
+   "end": 1248,
+   "strand": 1,
+   "normal": 1030.0,
+   "normal_jumps": 11,
+   "claim": 1073.0,
+   "claim_jumps": 9,
+   "four_base": {
+    "TCTA": 1,
+    "TCTG": 1
+   },
+   "shuffled_max": -404.0
+  },
+  {
+   "contig": "nad5",
+   "ref": "sp|Q34313|NU5M_DICDI",
+   "start": 389,
+   "end": 1982,
+   "strand": 1,
+   "normal": 817.0,
+   "normal_jumps": 8,
+   "claim": 817.0,
+   "claim_jumps": 8,
+   "four_base": {},
+   "shuffled_max": -304.0
+  },
+  {
+   "contig": "nad4",
+   "ref": "sp|Q37375|NU4M_ACACA",
+   "start": 88,
+   "end": 1375,
+   "strand": 1,
+   "normal": 706.0,
+   "normal_jumps": 5,
+   "claim": 759.0,
+   "claim_jumps": 4,
+   "four_base": {
+    "TCTA": 1,
+    "TCTT": 1
+   },
+   "shuffled_max": -131.0
+  },
+  {
+   "contig": "cox1",
+   "ref": "sp|Q37370|COX1_ACACA",
+   "start": 93,
+   "end": 1524,
+   "strand": 1,
+   "normal": 1152.0,
+   "normal_jumps": 15,
+   "claim": 1234.0,
+   "claim_jumps": 12,
+   "four_base": {
+    "TCCT": 1,
+    "TCTA": 1,
+    "TCTG": 1
+   },
+   "shuffled_max": -408.0
+  },
+  {
+   "contig": "nad1",
+   "ref": "sp|Q37313|NU1M_DICDI",
+   "start": 60,
+   "end": 988,
+   "strand": 1,
+   "normal": 310.0,
+   "normal_jumps": 10,
+   "claim": 371.0,
+   "claim_jumps": 8,
+   "four_base": {
+    "TCTA": 1,
+    "TCTT": 1
+   },
+   "shuffled_max": -311.0
+  },
+  {
+   "contig": "cox3",
+   "ref": "sp|O21049|COX3_DICDI",
+   "start": 155,
+   "end": 976,
+   "strand": 1,
+   "normal": 209.0,
+   "normal_jumps": 3,
+   "claim": 209.0,
+   "claim_jumps": 3,
+   "four_base": {},
+   "shuffled_max": -173.0
+  },
+  {
+   "contig": "cox2",
+   "ref": "sp|O21042|COX1_DICDI",
+   "start": 152,
+   "end": 765,
+   "strand": 1,
+   "normal": 304.0,
+   "normal_jumps": 6,
+   "claim": 316.0,
+   "claim_jumps": 5,
+   "four_base": {
+    "TCCT": 1
+   },
+   "shuffled_max": -225.0
+  },
+  {
+   "contig": "nad2",
+   "ref": "sp|Q37376|NU2M_ACACA",
+   "start": 106,
+   "end": 1264,
+   "strand": 1,
+   "normal": 397.0,
+   "normal_jumps": 3,
+   "claim": 470.0,
+   "claim_jumps": 1,
+   "four_base": {
+    "TCTA": 1,
+    "TCTT": 1
+   },
+   "shuffled_max": 17.0
+  },
+  {
+   "contig": "cob",
+   "ref": "sp|Q37378|CYB_ACACA",
+   "start": 60,
+   "end": 1182,
+   "strand": 1,
+   "normal": 222.0,
+   "normal_jumps": 13,
+   "claim": 335.0,
+   "claim_jumps": 11,
+   "four_base": {
+    "TCTG": 2,
+    "TCTA": 2
+   },
+   "shuffled_max": -408.0
+  },
+  {
+   "contig": "atp6",
+   "ref": "sp|Q27559|ATP6_DICDI",
+   "start": 208,
+   "end": 694,
+   "strand": 1,
+   "normal": 193.0,
+   "normal_jumps": 3,
+   "claim": 193.0,
+   "claim_jumps": 3,
+   "four_base": {},
+   "shuffled_max": -112.0
+  }
+ ]
+}

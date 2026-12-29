@@ -1,0 +1,103 @@
+{
+ "contigs_with_hits": 11,
+ "contigs_read": 11,
+ "genes": 13,
+ "shifted_genes": 1,
+ "used": {
+  "TCC": 10,
+  "TCT": 11
+ },
+ "top_triplets": [
+  [
+   "TCT",
+   374.0
+  ],
+  [
+   "TCC",
+   337.0
+  ],
+  [
+   "TAT",
+   276.0
+  ],
+  [
+   "TTA",
+   246.0
+  ],
+  [
+   "TTT",
+   229.0
+  ],
+  [
+   "AAT",
+   208.0
+  ],
+  [
+   "ATT",
+   180.0
+  ],
+  [
+   "GTT",
+   174.0
+  ]
+ ],
+ "best_residues": {
+  "TCT": [
+   [
+    "P",
+    374.0
+   ],
+   [
+    "S",
+    320.0
+   ],
+   [
+    "A",
+    318.0
+   ]
+  ],
+  "TCC": [
+   [
+    "P",
+    337.0
+   ],
+   [
+    "A",
+    265.0
+   ],
+   [
+    "D",
+    265.0
+   ]
+  ]
+ },
+ "M1_share": 1.0,
+ "M4_share": 1.0,
+ "triplet": {
+  "TCT": "pass",
+  "TCC": "pass"
+ },
+ "verdict": "reproduced",
+ "rows": [
+  {
+   "contig": "p_cob",
+   "ref": "sp|Q37378|CYB_ACACA",
+   "start": 60,
+   "end": 1179,
+   "strand": 1,
+   "normal": 362.0,
+   "normal_jumps": 13,
+   "claim": 1143.0,
+   "claim_jumps": 0,
+   "four_base": {
+    "TCCG": 4,
+    "TCTT": 5,
+    "TCCA": 4,
+    "TCCT": 2,
+    "TCTA": 5,
+    "TCTG": 1
+   },
+   "shuffled_max": 21.0
+  }
+ ]
+}
