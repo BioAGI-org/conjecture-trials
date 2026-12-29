@@ -1,0 +1,169 @@
+{
+ "contigs_read": 10,
+ "genes": 10,
+ "contigs_with_shifted_genes": 9,
+ "contigs_showing": {
+  "TCT/TCC": 8
+ },
+ "each_triplet": {
+  "TCT": {
+   "used": 44,
+   "adds": 1903.0,
+   "verdict": "pass"
+  },
+  "TCC": {
+   "used": 50,
+   "adds": 1986.0,
+   "verdict": "pass"
+  }
+ },
+ "verdict": "reproduced",
+ "showing": {
+  "TCT/TCC": [
+   "cox1",
+   "nad5",
+   "nad1",
+   "nad7",
+   "nad2",
+   "cob",
+   "atp6",
+   "cox2"
+  ]
+ },
+ "rows": [
+  {
+   "contig": "cox1",
+   "genes": [
+    [
+     "COX1_ACACA",
+     12
+    ]
+   ],
+   "top": "TCT/TCC",
+   "gain": 827.0,
+   "next": "TTT/TTC",
+   "next_gain": 249.0,
+   "used": 21,
+   "residue": "P"
+  },
+  {
+   "contig": "nad5",
+   "genes": [
+    [
+     "NU5M_ACACA",
+     11
+    ]
+   ],
+   "top": "TCT/TCC",
+   "gain": 534.0,
+   "next": "TTT/TTC",
+   "next_gain": 336.0,
+   "used": 15,
+   "residue": "P"
+  },
+  {
+   "contig": "nad4",
+   "genes": [
+    [
+     "NU4M_ACACA",
+     7
+    ]
+   ],
+   "top": "TCT/TCC",
+   "gain": 469.0,
+   "next": "ATT/ATC",
+   "next_gain": 331.0,
+   "used": 12
+  },
+  {
+   "contig": "nad1",
+   "genes": [
+    [
+     "NU1M_DICDI",
+     8
+    ]
+   ],
+   "top": "TCT/TCC",
+   "gain": 425.0,
+   "next": "TTA/TTG",
+   "next_gain": 243.0,
+   "used": 9,
+   "residue": "P"
+  },
+  {
+   "contig": "nad7",
+   "genes": [
+    [
+     "NDUS2_DICDI",
+     8
+    ]
+   ],
+   "top": "TCT/TCC",
+   "gain": 426.0,
+   "next": "AAA/AAG",
+   "next_gain": 223.0,
+   "used": 9,
+   "residue": "P"
+  },
+  {
+   "contig": "nad2",
+   "genes": [
+    [
+     "NU2M_ACACA",
+     4
+    ]
+   ],
+   "top": "TCT/TCC",
+   "gain": 251.0,
+   "next": "TTA/TTG",
+   "next_gain": 102.0,
+   "used": 6,
+   "residue": "P"
+  },
+  {
+   "contig": "cob",
+   "genes": [
+    [
+     "CYB_ACACA",
+     13
+    ]
+   ],
+   "top": "TCT/TCC",
+   "gain": 781.0,
+   "next": "TAT/TAC",
+   "next_gain": 385.0,
+   "used": 21,
+   "residue": "P"
+  },
+  {
+   "contig": "atp6",
+   "genes": [
+    [
+     "ATP6_DICDI",
+     4
+    ]
+   ],
+   "top": "TCT/TCC",
+   "gain": 213.0,
+   "next": "TTA/TTG",
+   "next_gain": 142.0,
+   "used": 5,
+   "residue": "P"
+  },
+  {
+   "contig": "cox2",
+   "genes": [
+    [
+     "COX1_DICDI",
+     4
+    ]
+   ],
+   "top": "TCT/TCC",
+   "gain": 303.0,
+   "next": "TTT/TTC",
+   "next_gain": 173.0,
+   "used": 8,
+   "residue": "P"
+  }
+ ]
+}

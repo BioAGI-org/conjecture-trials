@@ -1,0 +1,7 @@
+contigs_read 10
+genes 10
+contigs_with_shifted_genes 9
+contigs_showing {'TCT/TCC': 8}
+each_triplet {'TCT': {'used': 44, 'adds': 1903.0, 'verdict': 'pass'}, 'TCC': {'used': 50, 'adds': 1986.0, 'verdict': 'pass'}}
+verdict reproduced
+showing {'TCT/TCC': ['cox1', 'nad5', 'nad1', 'nad7', 'nad2', 'cob', 'atp6', 'cox2']}

@@ -1,0 +1,183 @@
+{
+ "contigs_read": 10,
+ "genes": 11,
+ "contigs_with_shifted_genes": 10,
+ "contigs_showing": {
+  "GGA/GGG": 8
+ },
+ "each_triplet": {
+  "TCT": {
+   "used": 0,
+   "adds": 0,
+   "verdict": "not judged"
+  },
+  "TCC": {
+   "used": 0,
+   "adds": 0,
+   "verdict": "not judged"
+  }
+ },
+ "verdict": "not reproduced",
+ "showing": {
+  "GGA/GGG": [
+   "nad7",
+   "nad5",
+   "nad4",
+   "cox1",
+   "nad1",
+   "cox2",
+   "nad2",
+   "cob"
+  ]
+ },
+ "rows": [
+  {
+   "contig": "nad7",
+   "genes": [
+    [
+     "NDUS2_RECAM",
+     11
+    ]
+   ],
+   "top": "GGA/GGG",
+   "gain": 637.0,
+   "next": "AAA/AAG",
+   "next_gain": 229.0,
+   "used": 12,
+   "residue": "P"
+  },
+  {
+   "contig": "nad5",
+   "genes": [
+    [
+     "NU5M_DICDI",
+     8
+    ]
+   ],
+   "top": "GGA/GGG",
+   "gain": 491.0,
+   "next": "TTT/TTC",
+   "next_gain": 297.0,
+   "used": 12,
+   "residue": "P"
+  },
+  {
+   "contig": "nad4",
+   "genes": [
+    [
+     "NU4M_ACACA",
+     5
+    ]
+   ],
+   "top": "GGA/GGG",
+   "gain": 414.0,
+   "next": "ATT/ATC",
+   "next_gain": 243.0,
+   "used": 11,
+   "residue": "P"
+  },
+  {
+   "contig": "cox1",
+   "genes": [
+    [
+     "COX1_ACACA",
+     15
+    ]
+   ],
+   "top": "GGA/GGG",
+   "gain": 881.0,
+   "next": "TTT/TTC",
+   "next_gain": 304.0,
+   "used": 18,
+   "residue": "P"
+  },
+  {
+   "contig": "nad1",
+   "genes": [
+    [
+     "NU1M_DICDI",
+     10
+    ]
+   ],
+   "top": "GGA/GGG",
+   "gain": 547.0,
+   "next": "TTA/TTG",
+   "next_gain": 250.0,
+   "used": 13,
+   "residue": "P"
+  },
+  {
+   "contig": "cox3",
+   "genes": [
+    [
+     "COX3_DICDI",
+     3
+    ]
+   ],
+   "top": "GGA/GGG",
+   "gain": 182.0,
+   "next": "ATT/ATC",
+   "next_gain": 124.0,
+   "used": 7
+  },
+  {
+   "contig": "cox2",
+   "genes": [
+    [
+     "COX1_DICDI",
+     6
+    ]
+   ],
+   "top": "GGA/GGG",
+   "gain": 350.0,
+   "next": "AAT/AAC",
+   "next_gain": 180.0,
+   "used": 7,
+   "residue": "P"
+  },
+  {
+   "contig": "nad2",
+   "genes": [
+    [
+     "NU2M_ACACA",
+     3
+    ]
+   ],
+   "top": "GGA/GGG",
+   "gain": 226.0,
+   "next": "AAT/AAC",
+   "next_gain": 130.0,
+   "used": 6,
+   "residue": "P"
+  },
+  {
+   "contig": "cob",
+   "genes": [
+    [
+     "CYB_ACACA",
+     13
+    ]
+   ],
+   "top": "GGA/GGG",
+   "gain": 868.0,
+   "next": "ATT/ATC",
+   "next_gain": 367.0,
+   "used": 20,
+   "residue": "P"
+  },
+  {
+   "contig": "atp6",
+   "genes": [
+    [
+     "ATP6_DICDI",
+     3
+    ]
+   ],
+   "top": "GGA/GGG",
+   "gain": 147.0,
+   "next": "TTA/TTG",
+   "next_gain": 83.0,
+   "used": 3
+  }
+ ]
+}
