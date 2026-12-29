@@ -1,0 +1,213 @@
+DRR555150 PRJDB18130 Aurantiochytrium sp. L3W
+DRR555152 PRJDB18130 Aurantiochytrium sp. 10W
+DRR555154 PRJDB18130 Aurantiochytrium sp. 8W
+DRR736403 PRJDB31262 aquaculture metagenome
+DRR736417 PRJDB31262 aquaculture metagenome
+DRR736410 PRJDB31262 aquaculture metagenome
+DRR128352 PRJDB6838 Aurantiochytrium sp. KH105
+DRR128353 PRJDB6838 Aurantiochytrium sp. KH105
+DRR128354 PRJDB6838 Aurantiochytrium sp. KH105
+ERR4592245 PRJEB37845 seagrass metagenome
+ERR4592243 PRJEB37845 seagrass metagenome
+ERR12658427 PRJEB72453 mangrove metagenome
+ERR12658426 PRJEB72453 mangrove metagenome
+SRR26222204 PRJNA1021530 mangrove metagenome
+SRR26222205 PRJNA1021530 mangrove metagenome
+SRR26421370 PRJNA1028847 mangrove metagenome
+SRR26421363 PRJNA1028847 mangrove metagenome
+SRR26421364 PRJNA1028847 mangrove metagenome
+SRR26836987 PRJNA1039584 mangrove metagenome
+SRR26836988 PRJNA1039584 mangrove metagenome
+SRR26836990 PRJNA1039584 mangrove metagenome
+SRR26903180 PRJNA1043081 mangrove metagenome
+SRR29293672 PRJNA1118458 mangrove metagenome
+SRR29293675 PRJNA1118458 mangrove metagenome
+SRR29293670 PRJNA1118458 mangrove metagenome
+SRR29790449 PRJNA1134804 Halophila beccarii
+SRR41633903 PRJNA1163869 Halophila stipulacea
+SRR30932364 PRJNA1171013 mangrove metagenome
+SRR30932363 PRJNA1171013 mangrove metagenome
+SRR30932362 PRJNA1171013 mangrove metagenome
+SRR31012006 PRJNA1173490 mangrove metagenome
+SRR31012007 PRJNA1173490 mangrove metagenome
+SRR31012000 PRJNA1173490 mangrove metagenome
+SRR35900186 PRJNA1176337 mangrove metagenome
+SRR32746020 PRJNA1235496 aquaculture metagenome
+SRR32746019 PRJNA1235496 aquaculture metagenome
+SRR32746016 PRJNA1235496 aquaculture metagenome
+SRR32899045 PRJNA1242385 Aurantiochytrium limacinum
+SRR32932194 PRJNA1244376 aquaculture metagenome
+SRR32932193 PRJNA1244376 aquaculture metagenome
+SRR32932201 PRJNA1244376 aquaculture metagenome
+SRR32995179 PRJNA1247005 Schizochytrium
+SRR32997095 PRJNA1247006 Schizochytrium
+SRR33000246 PRJNA1247126 Aurantiochytrium
+SRR33145201 PRJNA1250973 aquaculture metagenome
+SRR33145200 PRJNA1250973 aquaculture metagenome
+SRR33145189 PRJNA1250973 aquaculture metagenome
+SRR33315498 PRJNA1255540 Schizochytrium
+SRR33315490 PRJNA1255540 Schizochytrium
+SRR33694975 PRJNA1267732 mangrove metagenome
+SRR33694973 PRJNA1267732 mangrove metagenome
+SRR33694974 PRJNA1267732 mangrove metagenome
+SRR33801966 PRJNA1268163 mangrove metagenome
+SRR33801968 PRJNA1268163 mangrove metagenome
+SRR33801965 PRJNA1268163 mangrove metagenome
+SRR34004270 PRJNA1277716 aquaculture metagenome
+SRR34004274 PRJNA1277716 aquaculture metagenome
+SRR34004277 PRJNA1277716 aquaculture metagenome
+SRR34549772 PRJNA1291919 Aurantiochytrium
+SRR34549773 PRJNA1291919 Aurantiochytrium
+SRR34549779 PRJNA1291919 Aurantiochytrium
+SRR34878041 PRJNA1302134 mangrove metagenome
+SRR34878044 PRJNA1302134 mangrove metagenome
+SRR34878049 PRJNA1302134 mangrove metagenome
+SRR35628662 PRJNA1326979 aquaculture metagenome
+SRR35628660 PRJNA1326979 aquaculture metagenome
+SRR35628664 PRJNA1326979 aquaculture metagenome
+SRR35927571 PRJNA1341062 mangrove metagenome
+SRR35927043 PRJNA1341063 mangrove metagenome
+SRR35927617 PRJNA1341064 mangrove metagenome
+SRR35927046 PRJNA1341065 mangrove metagenome
+SRR35927117 PRJNA1341066 mangrove metagenome
+SRR35930451 PRJNA1341071 mangrove metagenome
+SRR35927162 PRJNA1341133 mangrove metagenome
+SRR35927225 PRJNA1341134 mangrove metagenome
+SRR35927030 PRJNA1341135 mangrove metagenome
+SRR35927597 PRJNA1341146 mangrove metagenome
+SRR35927116 PRJNA1341147 mangrove metagenome
+SRR35926864 PRJNA1341148 mangrove metagenome
+SRR35927045 PRJNA1341149 mangrove metagenome
+SRR35927164 PRJNA1341150 mangrove metagenome
+SRR35927038 PRJNA1341152 mangrove metagenome
+SRR35927108 PRJNA1341232 mangrove metagenome
+SRR35926748 PRJNA1341234 mangrove metagenome
+SRR35927113 PRJNA1341235 mangrove metagenome
+SRR35927028 PRJNA1341290 mangrove metagenome
+SRR35927112 PRJNA1341291 mangrove metagenome
+SRR35927039 PRJNA1341295 mangrove metagenome
+SRR35927060 PRJNA1341324 mangrove metagenome
+SRR35926873 PRJNA1341325 mangrove metagenome
+SRR35927059 PRJNA1341407 mangrove metagenome
+SRR35927165 PRJNA1341408 mangrove metagenome
+SRR35927063 PRJNA1341409 mangrove metagenome
+SRR35927575 PRJNA1341410 mangrove metagenome
+SRR35927115 PRJNA1341411 mangrove metagenome
+SRR35927048 PRJNA1341496 mangrove metagenome
+SRR35927061 PRJNA1341497 mangrove metagenome
+SRR35927036 PRJNA1341498 mangrove metagenome
+SRR35927054 PRJNA1341499 mangrove metagenome
+SRR35927325 PRJNA1341500 mangrove metagenome
+SRR35926872 PRJNA1341501 mangrove metagenome
+SRR35927170 PRJNA1341603 mangrove metagenome
+SRR35927066 PRJNA1341606 mangrove metagenome
+SRR35927272 PRJNA1341666 mangrove metagenome
+SRR35927647 PRJNA1341667 mangrove metagenome
+SRR35927224 PRJNA1341672 mangrove metagenome
+SRR35930461 PRJNA1341758 mangrove metagenome
+SRR35927080 PRJNA1341759 mangrove metagenome
+SRR35927557 PRJNA1341760 mangrove metagenome
+SRR35926866 PRJNA1341761 mangrove metagenome
+SRR35927642 PRJNA1341842 mangrove metagenome
+SRR35930561 PRJNA1341844 mangrove metagenome
+SRR35927064 PRJNA1341847 mangrove metagenome
+SRR35927271 PRJNA1341917 mangrove metagenome
+SRR35927584 PRJNA1342005 mangrove metagenome
+SRR35927079 PRJNA1342006 mangrove metagenome
+SRR35927104 PRJNA1342086 mangrove metagenome
+SRR35927032 PRJNA1342087 mangrove metagenome
+SRR35927157 PRJNA1342166 mangrove metagenome
+SRR35927606 PRJNA1342168 mangrove metagenome
+SRR35927027 PRJNA1342247 mangrove metagenome
+SRR35927326 PRJNA1342315 mangrove metagenome
+SRR35927062 PRJNA1342917 mangrove metagenome
+SRR35927327 PRJNA1342918 mangrove metagenome
+SRR35927042 PRJNA1342919 mangrove metagenome
+SRR35927041 PRJNA1343002 mangrove metagenome
+SRR35926867 PRJNA1343003 mangrove metagenome
+SRR35927493 PRJNA1343080 mangrove metagenome
+SRR35927168 PRJNA1343082 mangrove metagenome
+SRR35927065 PRJNA1343083 mangrove metagenome
+SRR35927035 PRJNA1343154 mangrove metagenome
+SRR35927273 PRJNA1343156 mangrove metagenome
+SRR35927047 PRJNA1343158 mangrove metagenome
+SRR35926863 PRJNA1343236 mangrove metagenome
+SRR35930589 PRJNA1343237 mangrove metagenome
+SRR35927734 PRJNA1343289 mangrove metagenome
+SRR35927058 PRJNA1343291 mangrove metagenome
+SRR35927595 PRJNA1343292 mangrove metagenome
+SRR35927031 PRJNA1343293 mangrove metagenome
+SRR35927643 PRJNA1343381 mangrove metagenome
+SRR35927052 PRJNA1343383 mangrove metagenome
+SRR35927494 PRJNA1343384 mangrove metagenome
+SRR35927101 PRJNA1343385 mangrove metagenome
+SRR35927178 PRJNA1343386 mangrove metagenome
+SRR35927044 PRJNA1343387 mangrove metagenome
+SRR35927040 PRJNA1343388 mangrove metagenome
+SRR35927033 PRJNA1343389 mangrove metagenome
+SRR35930554 PRJNA1343390 mangrove metagenome
+SRR35927274 PRJNA1343469 mangrove metagenome
+SRR35927553 PRJNA1343473 mangrove metagenome
+SRR35926870 PRJNA1343474 mangrove metagenome
+SRR35927161 PRJNA1343510 mangrove metagenome
+SRR35927158 PRJNA1343511 mangrove metagenome
+SRR35927110 PRJNA1343512 mangrove metagenome
+SRR35927599 PRJNA1343514 mangrove metagenome
+SRR35927099 PRJNA1343515 mangrove metagenome
+SRR35927049 PRJNA1343516 mangrove metagenome
+SRR35927100 PRJNA1343617 mangrove metagenome
+SRR35927029 PRJNA1343618 mangrove metagenome
+SRR35927156 PRJNA1343619 mangrove metagenome
+SRR36138978 PRJNA1345222 Aurantiochytrium sp. SEK 209
+SRR35847716 PRJNA1347934 aquaculture metagenome
+SRR35847708 PRJNA1347934 aquaculture metagenome
+SRR35847707 PRJNA1347934 aquaculture metagenome
+SRR35903379 PRJNA1354453 aquaculture metagenome
+SRR35903395 PRJNA1354453 aquaculture metagenome
+SRR35903398 PRJNA1354453 aquaculture metagenome
+SRR36831796 PRJNA1398807 Schizochytrium sp. ATCC 20888
+SRR39685572 PRJNA1427715 mangrove metagenome
+SRR39685574 PRJNA1427715 mangrove metagenome
+SRR39685571 PRJNA1427715 mangrove metagenome
+SRR37421329 PRJNA1429845 seagrass metagenome
+SRR37421343 PRJNA1429845 seagrass metagenome
+SRR37673580 PRJNA1438873 mangrove metagenome
+SRR38789144 PRJNA1449369 mangrove metagenome
+SRR38516366 PRJNA1462353 aquaculture metagenome
+SRR38516369 PRJNA1462353 aquaculture metagenome
+SRR38516348 PRJNA1462353 aquaculture metagenome
+SRR38893829 PRJNA1472372 mangrove metagenome
+SRR38893824 PRJNA1472372 mangrove metagenome
+SRR38893758 PRJNA1472372 mangrove metagenome
+SRR40322293 PRJNA1514947 aquaculture metagenome
+SRR40322294 PRJNA1514947 aquaculture metagenome
+SRR40322286 PRJNA1514947 aquaculture metagenome
+SRR40456937 PRJNA1518281 mangrove metagenome
+SRR40456926 PRJNA1518281 mangrove metagenome
+SRR40456939 PRJNA1518281 mangrove metagenome
+SRR596248 PRJNA177937 Mucochytrium quahogii
+SRR2910019 PRJNA301203 Aurantiochytrium sp. T66
+SRR5877255 PRJNA396090 Halophila ovalis
+SRR6339167 PRJNA419716 Thraustochytriidae
+SRR6339165 PRJNA419716 Schizochytrium
+SRR6339166 PRJNA419716 Schizochytrium
+SRR7611010 PRJNA483186 Schizochytrium sp. TIO01
+SRR8029982 PRJNA495801 Aurantiochytrium
+SRR12496088 PRJNA607370 Labyrinthula sp. Ha
+SRR11313514 PRJNA612804 Aurantiochytrium limacinum
+SRR18725098 PRJNA697408 mangrove metagenome
+SRR18725150 PRJNA697530 mangrove metagenome
+SRR18724479 PRJNA697531 mangrove metagenome
+SRR18725091 PRJNA697532 mangrove metagenome
+SRR18725089 PRJNA697533 mangrove metagenome
+SRR18725094 PRJNA697534 mangrove metagenome
+SRR18725158 PRJNA697535 mangrove metagenome
+SRR18726453 PRJNA697536 mangrove metagenome
+SRR18726454 PRJNA697537 mangrove metagenome
+SRR16828726 PRJNA778090 Halophila beccarii
+SRR16828724 PRJNA778090 Halophila beccarii
+SRR16828723 PRJNA778090 Halophila beccarii
+SRR23264826 PRJNA844486 Botryochytrium
+SRR23265074 PRJNA844489 Oblongichytrium
+SRR28555003 PRJNA947761 Aurantiochytrium limacinum
+SRR28555002 PRJNA947761 Aurantiochytrium limacinum
