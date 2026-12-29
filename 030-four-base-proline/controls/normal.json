@@ -1,0 +1,186 @@
+{
+ "genes": [
+  {
+   "contig": "cox1",
+   "ref": "sp|Q37370|COX1_ACACA",
+   "codons": 502,
+   "normal": 1943.0,
+   "normal_jumps": 2,
+   "claim": 1985.0,
+   "claim_jumps": 1,
+   "four_base": 1,
+   "shuffled_max": -44.0
+  },
+  {
+   "contig": "nad7",
+   "ref": "sp|O21270|NDUS2_RECAM",
+   "codons": 389,
+   "normal": 1667.0,
+   "normal_jumps": 0,
+   "claim": 1667.0,
+   "claim_jumps": 0,
+   "four_base": 0,
+   "shuffled_max": -72.0
+  },
+  {
+   "contig": "nad5",
+   "ref": "sp|Q37372|NU5M_ACACA",
+   "codons": 661,
+   "normal": 1652.0,
+   "normal_jumps": 0,
+   "claim": 1652.0,
+   "claim_jumps": 0,
+   "four_base": 0,
+   "shuffled_max": 21.0
+  },
+  {
+   "contig": "nad4",
+   "ref": "sp|Q37375|NU4M_ACACA",
+   "codons": 461,
+   "normal": 1201.0,
+   "normal_jumps": 0,
+   "claim": 1201.0,
+   "claim_jumps": 0,
+   "four_base": 0,
+   "shuffled_max": 54.0
+  },
+  {
+   "contig": "cob",
+   "ref": "sp|Q37378|CYB_ACACA",
+   "codons": 375,
+   "normal": 1148.0,
+   "normal_jumps": 0,
+   "claim": 1148.0,
+   "claim_jumps": 0,
+   "four_base": 0,
+   "shuffled_max": 0.0
+  },
+  {
+   "contig": "nad1",
+   "ref": "sp|Q37313|NU1M_DICDI",
+   "codons": 309,
+   "normal": 874.0,
+   "normal_jumps": 0,
+   "claim": 874.0,
+   "claim_jumps": 0,
+   "four_base": 0,
+   "shuffled_max": -13.0
+  },
+  {
+   "contig": "cox3",
+   "ref": "sp|Q37374|COX3_ACACA",
+   "codons": 259,
+   "normal": 789.0,
+   "normal_jumps": 0,
+   "claim": 789.0,
+   "claim_jumps": 0,
+   "four_base": 0,
+   "shuffled_max": 4.0
+  },
+  {
+   "contig": "nad2",
+   "ref": "sp|Q37376|NU2M_ACACA",
+   "codons": 492,
+   "normal": 777.0,
+   "normal_jumps": 0,
+   "claim": 777.0,
+   "claim_jumps": 0,
+   "four_base": 0,
+   "shuffled_max": 80.0
+  },
+  {
+   "contig": "cox2",
+   "ref": "sp|O21042|COX1_DICDI",
+   "codons": 238,
+   "normal": 771.0,
+   "normal_jumps": 0,
+   "claim": 771.0,
+   "claim_jumps": 0,
+   "four_base": 0,
+   "shuffled_max": -26.0
+  },
+  {
+   "contig": "atp6",
+   "ref": "sp|Q37385|ATP6_ACACA",
+   "codons": 237,
+   "normal": 481.0,
+   "normal_jumps": 0,
+   "claim": 481.0,
+   "claim_jumps": 0,
+   "four_base": 0,
+   "shuffled_max": 52.0
+  }
+ ],
+ "testable": 0,
+ "top_triplets": [
+  [
+   "ATT",
+   104.0
+  ],
+  [
+   "AAA",
+   55.0
+  ],
+  [
+   "TTA",
+   50.0
+  ],
+  [
+   "AAT",
+   47.0
+  ],
+  [
+   "ACG",
+   47.0
+  ],
+  [
+   "CTG",
+   47.0
+  ],
+  [
+   "GCG",
+   47.0
+  ],
+  [
+   "GTT",
+   47.0
+  ]
+ ],
+ "best_residues": {
+  "TCT": [
+   [
+    "A",
+    0.0
+   ],
+   [
+    "C",
+    0.0
+   ],
+   [
+    "D",
+    0.0
+   ]
+  ],
+  "TCC": [
+   [
+    "S",
+    47.0
+   ],
+   [
+    "A",
+    44.0
+   ],
+   [
+    "N",
+    44.0
+   ]
+  ]
+ },
+ "marks": {
+  "M1_better_than_a_frameshift": false,
+  "M2_top_two_of_64": false,
+  "M3_proline_best_of_20": false,
+  "M4_beats_100_shuffles": false
+ },
+ "passed": false
+}

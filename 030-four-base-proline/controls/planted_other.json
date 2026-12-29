@@ -1,0 +1,186 @@
+{
+ "genes": [
+  {
+   "contig": "nad7",
+   "ref": "sp|O21270|NDUS2_RECAM",
+   "codons": 393,
+   "normal": 1030.0,
+   "normal_jumps": 11,
+   "claim": 1073.0,
+   "claim_jumps": 9,
+   "four_base": 2,
+   "shuffled_max": -404.0
+  },
+  {
+   "contig": "nad5",
+   "ref": "sp|Q34313|NU5M_DICDI",
+   "codons": 531,
+   "normal": 817.0,
+   "normal_jumps": 8,
+   "claim": 817.0,
+   "claim_jumps": 8,
+   "four_base": 0,
+   "shuffled_max": -304.0
+  },
+  {
+   "contig": "nad4",
+   "ref": "sp|Q37375|NU4M_ACACA",
+   "codons": 429,
+   "normal": 706.0,
+   "normal_jumps": 5,
+   "claim": 759.0,
+   "claim_jumps": 4,
+   "four_base": 2,
+   "shuffled_max": -131.0
+  },
+  {
+   "contig": "cox1",
+   "ref": "sp|Q37370|COX1_ACACA",
+   "codons": 477,
+   "normal": 1152.0,
+   "normal_jumps": 15,
+   "claim": 1234.0,
+   "claim_jumps": 12,
+   "four_base": 3,
+   "shuffled_max": -408.0
+  },
+  {
+   "contig": "nad1",
+   "ref": "sp|Q37313|NU1M_DICDI",
+   "codons": 309,
+   "normal": 310.0,
+   "normal_jumps": 10,
+   "claim": 371.0,
+   "claim_jumps": 8,
+   "four_base": 2,
+   "shuffled_max": -311.0
+  },
+  {
+   "contig": "cox3",
+   "ref": "sp|O21049|COX3_DICDI",
+   "codons": 273,
+   "normal": 209.0,
+   "normal_jumps": 3,
+   "claim": 209.0,
+   "claim_jumps": 3,
+   "four_base": 0,
+   "shuffled_max": -173.0
+  },
+  {
+   "contig": "cox2",
+   "ref": "sp|O21042|COX1_DICDI",
+   "codons": 204,
+   "normal": 304.0,
+   "normal_jumps": 6,
+   "claim": 316.0,
+   "claim_jumps": 5,
+   "four_base": 1,
+   "shuffled_max": -225.0
+  },
+  {
+   "contig": "nad2",
+   "ref": "sp|Q37376|NU2M_ACACA",
+   "codons": 386,
+   "normal": 397.0,
+   "normal_jumps": 3,
+   "claim": 470.0,
+   "claim_jumps": 1,
+   "four_base": 2,
+   "shuffled_max": 17.0
+  },
+  {
+   "contig": "cob",
+   "ref": "sp|Q37378|CYB_ACACA",
+   "codons": 374,
+   "normal": 222.0,
+   "normal_jumps": 13,
+   "claim": 335.0,
+   "claim_jumps": 11,
+   "four_base": 4,
+   "shuffled_max": -408.0
+  },
+  {
+   "contig": "atp6",
+   "ref": "sp|Q27559|ATP6_DICDI",
+   "codons": 162,
+   "normal": 193.0,
+   "normal_jumps": 3,
+   "claim": 193.0,
+   "claim_jumps": 3,
+   "four_base": 0,
+   "shuffled_max": -112.0
+  }
+ ],
+ "testable": 0,
+ "top_triplets": [
+  [
+   "GGA",
+   4743.0
+  ],
+  [
+   "TTT",
+   1583.0
+  ],
+  [
+   "ATT",
+   1563.0
+  ],
+  [
+   "TTA",
+   1468.0
+  ],
+  [
+   "AAT",
+   1046.0
+  ],
+  [
+   "TAT",
+   1013.0
+  ],
+  [
+   "GTT",
+   902.0
+  ],
+  [
+   "AAA",
+   656.0
+  ]
+ ],
+ "best_residues": {
+  "TCT": [
+   [
+    "S",
+    430.0
+   ],
+   [
+    "T",
+    408.0
+   ],
+   [
+    "A",
+    407.0
+   ]
+  ],
+  "TCC": [
+   [
+    "P",
+    58.0
+   ],
+   [
+    "A",
+    42.0
+   ],
+   [
+    "D",
+    42.0
+   ]
+  ]
+ },
+ "marks": {
+  "M1_better_than_a_frameshift": false,
+  "M2_top_two_of_64": false,
+  "M3_proline_best_of_20": false,
+  "M4_beats_100_shuffles": false
+ },
+ "passed": false
+}

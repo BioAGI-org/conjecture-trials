@@ -1,0 +1,186 @@
+{
+ "genes": [
+  {
+   "contig": "cox1",
+   "ref": "sp|Q37370|COX1_ACACA",
+   "codons": 478,
+   "normal": 1206.0,
+   "normal_jumps": 12,
+   "claim": 2033.0,
+   "claim_jumps": 0,
+   "four_base": 21,
+   "shuffled_max": 19.0
+  },
+  {
+   "contig": "nad5",
+   "ref": "sp|Q37372|NU5M_ACACA",
+   "codons": 612,
+   "normal": 939.0,
+   "normal_jumps": 11,
+   "claim": 1473.0,
+   "claim_jumps": 2,
+   "four_base": 15,
+   "shuffled_max": -36.0
+  },
+  {
+   "contig": "nad4",
+   "ref": "sp|Q37375|NU4M_ACACA",
+   "codons": 438,
+   "normal": 673.0,
+   "normal_jumps": 7,
+   "claim": 1142.0,
+   "claim_jumps": 0,
+   "four_base": 12,
+   "shuffled_max": 60.0
+  },
+  {
+   "contig": "cox3",
+   "ref": "sp|Q37374|COX3_ACACA",
+   "codons": 247,
+   "normal": 592.0,
+   "normal_jumps": 2,
+   "claim": 741.0,
+   "claim_jumps": 0,
+   "four_base": 3,
+   "shuffled_max": 26.0
+  },
+  {
+   "contig": "nad1",
+   "ref": "sp|Q37313|NU1M_DICDI",
+   "codons": 313,
+   "normal": 453.0,
+   "normal_jumps": 8,
+   "claim": 878.0,
+   "claim_jumps": 0,
+   "four_base": 9,
+   "shuffled_max": -2.0
+  },
+  {
+   "contig": "nad7",
+   "ref": "sp|Q23883|NDUS2_DICDI",
+   "codons": 353,
+   "normal": 687.0,
+   "normal_jumps": 8,
+   "claim": 1113.0,
+   "claim_jumps": 0,
+   "four_base": 9,
+   "shuffled_max": -27.0
+  },
+  {
+   "contig": "nad2",
+   "ref": "sp|Q37376|NU2M_ACACA",
+   "codons": 490,
+   "normal": 522.0,
+   "normal_jumps": 4,
+   "claim": 773.0,
+   "claim_jumps": 0,
+   "four_base": 6,
+   "shuffled_max": 102.0
+  },
+  {
+   "contig": "cob",
+   "ref": "sp|Q37378|CYB_ACACA",
+   "codons": 373,
+   "normal": 362.0,
+   "normal_jumps": 13,
+   "claim": 1143.0,
+   "claim_jumps": 0,
+   "four_base": 21,
+   "shuffled_max": 21.0
+  },
+  {
+   "contig": "atp6",
+   "ref": "sp|Q27559|ATP6_DICDI",
+   "codons": 192,
+   "normal": 208.0,
+   "normal_jumps": 4,
+   "claim": 421.0,
+   "claim_jumps": 0,
+   "four_base": 5,
+   "shuffled_max": 28.0
+  },
+  {
+   "contig": "cox2",
+   "ref": "sp|O21042|COX1_DICDI",
+   "codons": 186,
+   "normal": 244.0,
+   "normal_jumps": 4,
+   "claim": 547.0,
+   "claim_jumps": 0,
+   "four_base": 8,
+   "shuffled_max": -7.0
+  }
+ ],
+ "testable": 9,
+ "top_triplets": [
+  [
+   "TCT",
+   2160.0
+  ],
+  [
+   "TCC",
+   2066.0
+  ],
+  [
+   "TTA",
+   1711.0
+  ],
+  [
+   "TTT",
+   1479.0
+  ],
+  [
+   "ATT",
+   1332.0
+  ],
+  [
+   "TAT",
+   1098.0
+  ],
+  [
+   "AAT",
+   1041.0
+  ],
+  [
+   "GTT",
+   816.0
+  ]
+ ],
+ "best_residues": {
+  "TCT": [
+   [
+    "P",
+    2160.0
+   ],
+   [
+    "A",
+    1901.0
+   ],
+   [
+    "S",
+    1900.0
+   ]
+  ],
+  "TCC": [
+   [
+    "P",
+    2066.0
+   ],
+   [
+    "A",
+    1731.0
+   ],
+   [
+    "S",
+    1729.0
+   ]
+  ]
+ },
+ "marks": {
+  "M1_better_than_a_frameshift": true,
+  "M2_top_two_of_64": true,
+  "M3_proline_best_of_20": true,
+  "M4_beats_100_shuffles": true
+ },
+ "passed": true
+}

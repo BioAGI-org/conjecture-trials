@@ -1,0 +1,6 @@
+   contig=cox1 ref=sp|Q37370|COX1_ACACA codons=478 normal=1206.0 normal_jumps=12 claim=2033.0 claim_jumps=0 four_base=21 shuffled_max=19.0
+testable 1
+top_triplets [('TCC', 405.0), ('TCT', 354.0), ('TTA', 247.0), ('TTT', 243.0), ('ATT', 170.0), ('TGG', 150.0), ('TAT', 122.0), ('GAT', 118.0)]
+best_residues {'TCT': [('P', 354.0), ('S', 288.0), ('A', 286.0)], 'TCC': [('P', 405.0), ('A', 325.0), ('D', 325.0)]}
+marks {'M1_better_than_a_frameshift': True, 'M2_top_two_of_64': True, 'M3_proline_best_of_20': True, 'M4_beats_100_shuffles': True}
+passed True

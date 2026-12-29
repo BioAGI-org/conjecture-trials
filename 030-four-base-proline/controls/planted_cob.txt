@@ -1,0 +1,6 @@
+   contig=cob ref=sp|Q37378|CYB_ACACA codons=373 normal=362.0 normal_jumps=13 claim=1143.0 claim_jumps=0 four_base=21 shuffled_max=21.0
+testable 1
+top_triplets [('TCT', 374.0), ('TCC', 337.0), ('TAT', 276.0), ('TTA', 246.0), ('TTT', 229.0), ('AAT', 208.0), ('ATT', 180.0), ('GTT', 174.0)]
+best_residues {'TCT': [('P', 374.0), ('S', 320.0), ('A', 318.0)], 'TCC': [('P', 337.0), ('A', 265.0), ('D', 265.0)]}
+marks {'M1_better_than_a_frameshift': True, 'M2_top_two_of_64': True, 'M3_proline_best_of_20': True, 'M4_beats_100_shuffles': True}
+passed True

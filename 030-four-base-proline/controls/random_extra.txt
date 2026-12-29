@@ -1,0 +1,15 @@
+   contig=cox2 ref=sp|O21042|COX1_DICDI codons=241 normal=389.0 normal_jumps=7 claim=431.0 claim_jumps=6 four_base=1 shuffled_max=-282.0
+   contig=cox1 ref=sp|Q37370|COX1_ACACA codons=437 normal=1349.0 normal_jumps=11 claim=1424.0 claim_jumps=8 four_base=4 shuffled_max=-293.0
+   contig=cox3 ref=sp|Q37374|COX3_ACACA codons=296 normal=441.0 normal_jumps=7 claim=515.0 claim_jumps=5 four_base=2 shuffled_max=-166.0
+   contig=nad7 ref=sp|O21270|NDUS2_RECAM codons=344 normal=1111.0 normal_jumps=6 claim=1191.0 claim_jumps=4 four_base=2 shuffled_max=-185.0
+   contig=cob ref=sp|Q37311|CYB_DICDI codons=337 normal=303.0 normal_jumps=14 claim=477.0 claim_jumps=9 four_base=6 shuffled_max=-306.0
+   contig=nad5 ref=sp|Q37372|NU5M_ACACA codons=639 normal=1012.0 normal_jumps=13 claim=1059.0 claim_jumps=12 four_base=1 shuffled_max=-472.0
+   contig=nad4 ref=sp|Q37375|NU4M_ACACA codons=428 normal=751.0 normal_jumps=9 claim=773.0 claim_jumps=8 four_base=1 shuffled_max=-197.0
+   contig=nad1 ref=sp|Q37381|NU1M_ACACA codons=312 normal=462.0 normal_jumps=8 claim=537.0 claim_jumps=6 four_base=2 shuffled_max=-245.0
+   contig=atp6 ref=sp|Q37385|ATP6_ACACA codons=167 normal=213.0 normal_jumps=4 claim=213.0 claim_jumps=4 four_base=0 shuffled_max=-136.0
+   contig=nad2 ref=sp|Q37376|NU2M_ACACA codons=412 normal=333.0 normal_jumps=7 claim=452.0 claim_jumps=4 four_base=3 shuffled_max=-77.0
+testable 1
+top_triplets [('TTT', 1667.0), ('ATT', 1432.0), ('TTA', 1300.0), ('TAT', 1295.0), ('AAT', 874.0), ('ATA', 825.0), ('TAA', 761.0), ('AAA', 734.0)]
+best_residues {'TCT': [('A', 459.0), ('C', 456.0), ('S', 456.0)], 'TCC': [('P', 328.0), ('S', 279.0), ('A', 276.0)]}
+marks {'M1_better_than_a_frameshift': True, 'M2_top_two_of_64': False, 'M3_proline_best_of_20': False, 'M4_beats_100_shuffles': True}
+passed False
