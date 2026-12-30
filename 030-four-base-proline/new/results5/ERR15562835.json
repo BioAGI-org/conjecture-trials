@@ -1,0 +1,279 @@
+{
+ "contigs_read": 58,
+ "genes": 52,
+ "contigs_with_shifted_genes": 18,
+ "contigs_showing": {},
+ "each_triplet": {
+  "TCT": {
+   "used": 0,
+   "adds": 0,
+   "verdict": "not judged"
+  },
+  "TCC": {
+   "used": 0,
+   "adds": 0,
+   "verdict": "not judged"
+  }
+ },
+ "verdict": "not reproduced",
+ "showing": {},
+ "rows": [
+  {
+   "contig": "ERR15562835_595944",
+   "genes": [
+    [
+     "COX1_ACACA",
+     10
+    ]
+   ],
+   "top": "CTA/CTG",
+   "gain": 178.0,
+   "next": "TGA/TGG",
+   "next_gain": 152.0,
+   "used": 5
+  },
+  {
+   "contig": "ERR15562835_562762",
+   "genes": [
+    [
+     "CYB_ACACA",
+     7
+    ]
+   ],
+   "top": "TGA/TGG",
+   "gain": 115.0,
+   "next": "ATA/ATG",
+   "next_gain": 88.0,
+   "used": 3
+  },
+  {
+   "contig": "ERR15562835_407045",
+   "genes": [
+    [
+     "NU1M_DICDI",
+     6
+    ]
+   ],
+   "top": "CTA/CTG",
+   "gain": 165.0,
+   "next": "TGA/TGG",
+   "next_gain": 127.0,
+   "used": 5
+  },
+  {
+   "contig": "ERR15562835_146773",
+   "genes": [
+    [
+     "ATPA_DICDI",
+     5
+    ]
+   ],
+   "top": "CCT/CCC",
+   "gain": 143.0,
+   "next": "GTA/GTG",
+   "next_gain": 138.0,
+   "used": 5
+  },
+  {
+   "contig": "ERR15562835_324315",
+   "genes": [
+    [
+     "ATPA_ACACA",
+     6
+    ]
+   ],
+   "top": "TTA/TTG",
+   "gain": 189.0,
+   "next": "TGA/TGG",
+   "next_gain": 145.0,
+   "used": 6
+  },
+  {
+   "contig": "ERR15562835_1334144",
+   "genes": [
+    [
+     "SDHB_RECAM",
+     10
+    ]
+   ],
+   "top": "AAT/AAC",
+   "gain": 311.0,
+   "next": "TGT/TGC",
+   "next_gain": 239.0,
+   "used": 10
+  },
+  {
+   "contig": "ERR15562835_243827",
+   "genes": [
+    [
+     "COX1_DICDI",
+     6
+    ]
+   ],
+   "top": "TGA/TGG",
+   "gain": 135.0,
+   "next": "CTA/CTG",
+   "next_gain": 130.0,
+   "used": 3
+  },
+  {
+   "contig": "ERR15562835_528777",
+   "genes": [
+    [
+     "ATPA_ACACA",
+     4
+    ]
+   ],
+   "top": "TTA/TTG",
+   "gain": 51.0,
+   "next": "ACT/ACC",
+   "next_gain": 50.0,
+   "used": 7
+  },
+  {
+   "contig": "ERR15562835_467217",
+   "genes": [
+    [
+     "CYB_ACACA",
+     6
+    ]
+   ],
+   "top": "CTA/CTG",
+   "gain": 88.0,
+   "next": "TGA/TGG",
+   "next_gain": 84.0,
+   "used": 2
+  },
+  {
+   "contig": "ERR15562835_2241497",
+   "genes": [
+    [
+     "NU1M_DICDI",
+     6
+    ]
+   ],
+   "top": "AAA/AAG",
+   "gain": 108.0,
+   "next": "CTA/CTG",
+   "next_gain": 98.0,
+   "used": 4
+  },
+  {
+   "contig": "ERR15562835_3003176",
+   "genes": [
+    [
+     "COX3_ACACA",
+     4
+    ],
+    [
+     "NU3M_RECAM",
+     4
+    ]
+   ],
+   "top": "CCT/CCC",
+   "gain": 127.0,
+   "next": "CTT/CTC",
+   "next_gain": 126.0,
+   "used": 5
+  },
+  {
+   "contig": "ERR15562835_393105",
+   "genes": [
+    [
+     "NU5M_DICDI",
+     6
+    ]
+   ],
+   "top": "CTA/CTG",
+   "gain": 170.0,
+   "next": "TGA/TGG",
+   "next_gain": 108.0,
+   "used": 6,
+   "residue": "W"
+  },
+  {
+   "contig": "ERR15562835_1983115",
+   "genes": [
+    [
+     "NDUS1_RECAM",
+     3
+    ]
+   ],
+   "top": "AAT/AAC",
+   "gain": 96.0,
+   "next": "TTT/TTC",
+   "next_gain": 96.0,
+   "used": 4
+  },
+  {
+   "contig": "ERR15562835_1188137",
+   "genes": [
+    [
+     "NDUS3_RECAM",
+     5
+    ]
+   ],
+   "top": "AAA/AAG",
+   "gain": 108.0,
+   "next": "CTT/CTC",
+   "next_gain": 106.0,
+   "used": 8
+  },
+  {
+   "contig": "ERR15562835_310979",
+   "genes": [
+    [
+     "NDUS2_RECAM",
+     4
+    ]
+   ],
+   "top": "GTA/GTG",
+   "gain": 96.0,
+   "next": "TTT/TTC",
+   "next_gain": 87.0,
+   "used": 4
+  },
+  {
+   "contig": "ERR15562835_1703350",
+   "genes": [
+    [
+     "COX1_ACACA",
+     4
+    ]
+   ],
+   "top": "TGA/TGG",
+   "gain": 83.0,
+   "next": "AAT/AAC",
+   "next_gain": 61.0,
+   "used": 2
+  },
+  {
+   "contig": "ERR15562835_653571",
+   "genes": [
+    [
+     "CYB_DICDI",
+     4
+    ]
+   ],
+   "top": "TGA/TGG",
+   "gain": 59.0,
+   "next": "CAT/CAC",
+   "next_gain": 57.0,
+   "used": 3
+  },
+  {
+   "contig": "ERR15562835_58007",
+   "genes": [
+    [
+     "RM02_RECAM",
+     3
+    ]
+   ],
+   "top": "ATA/ATG",
+   "gain": 105.0,
+   "next": "TGT/TGC",
+   "next_gain": 93.0,
+   "used": 5
+  }
+ ]
+}

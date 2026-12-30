@@ -1,0 +1,10 @@
+SRR12681089 slime net contigs 281 | contigs with a hit 8640 | slime net among the 300 read 29
+SRR29999185 slime net contigs 186 | contigs with a hit 6014 | slime net among the 300 read 24
+SRR29999184 slime net contigs 170 | contigs with a hit 4799 | slime net among the 300 read 27
+SRR39247015 slime net contigs 92 | contigs with a hit 2935 | slime net among the 300 read 10
+SRR29270395 slime net contigs 73 | contigs with a hit 2294 | slime net among the 300 read 13
+SRR39247018 slime net contigs 68 | contigs with a hit 2599 | slime net among the 300 read 6
+SRR37421328 slime net contigs 64 | contigs with a hit 2642 | slime net among the 300 read 16
+SRR25010667 slime net contigs 62 | contigs with a hit 2378 | slime net among the 300 read 25
+known ERR13828567 81 2563 31
+known SRR35862876 51 1689 26

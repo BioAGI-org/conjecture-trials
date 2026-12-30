@@ -1,0 +1,86 @@
+{
+ "contigs_read": 40,
+ "genes": 173,
+ "contigs_with_shifted_genes": 4,
+ "contigs_showing": {},
+ "each_triplet": {
+  "TCT": {
+   "used": 0,
+   "adds": 0,
+   "verdict": "not judged"
+  },
+  "TCC": {
+   "used": 0,
+   "adds": 0,
+   "verdict": "not judged"
+  }
+ },
+ "verdict": "not reproduced",
+ "showing": {},
+ "rows": [
+  {
+   "contig": "ERR15826995_61781",
+   "genes": [
+    [
+     "COX1_ACACA",
+     6
+    ],
+    [
+     "COX3_ACACA",
+     9
+    ]
+   ],
+   "top": "TGA/TGG",
+   "gain": 328.0,
+   "next": "TTA/TTG",
+   "next_gain": 297.0,
+   "used": 10
+  },
+  {
+   "contig": "ERR15826995_20451",
+   "genes": [
+    [
+     "COX1_ACACA",
+     5
+    ]
+   ],
+   "top": "GCA/GCG",
+   "gain": 153.0,
+   "next": "CGA/CGG",
+   "next_gain": 142.0,
+   "used": 10
+  },
+  {
+   "contig": "ERR15826995_2528",
+   "genes": [
+    [
+     "CYB_ACACA",
+     8
+    ],
+    [
+     "NU4M_DICDI",
+     8
+    ]
+   ],
+   "top": "TGA/TGG",
+   "gain": 317.0,
+   "next": "GTA/GTG",
+   "next_gain": 312.0,
+   "used": 8
+  },
+  {
+   "contig": "ERR15826995_221393",
+   "genes": [
+    [
+     "NU5M_DICDI",
+     5
+    ]
+   ],
+   "top": "TTT/TTC",
+   "gain": 197.0,
+   "next": "TTA/TTG",
+   "next_gain": 175.0,
+   "used": 6
+  }
+ ]
+}

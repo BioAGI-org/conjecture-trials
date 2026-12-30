@@ -1,0 +1,108 @@
+{
+ "contigs_read": 300,
+ "genes": 444,
+ "contigs_with_shifted_genes": 5,
+ "contigs_showing": {},
+ "each_triplet": {
+  "TCT": {
+   "used": 0,
+   "adds": 0,
+   "verdict": "not judged"
+  },
+  "TCC": {
+   "used": 0,
+   "adds": 0,
+   "verdict": "not judged"
+  }
+ },
+ "verdict": "not reproduced",
+ "showing": {},
+ "rows": [
+  {
+   "contig": "SRR39247015_673448",
+   "genes": [
+    [
+     "COX1_ACACA",
+     8
+    ],
+    [
+     "CYB_ACACA",
+     6
+    ],
+    [
+     "NU5M_ACACA",
+     19
+    ],
+    [
+     "NU1M_DICDI",
+     8
+    ],
+    [
+     "ATP6_DICDI",
+     6
+    ]
+   ],
+   "top": "TTA/TTG",
+   "gain": 1090.0,
+   "next": "TTT/TTC",
+   "next_gain": 951.0,
+   "used": 46
+  },
+  {
+   "contig": "SRR39247015_790386",
+   "genes": [
+    [
+     "COX1_ACACA",
+     5
+    ]
+   ],
+   "top": "TTT/TTC",
+   "gain": 133.0,
+   "next": "AAT/AAC",
+   "next_gain": 130.0,
+   "used": 13
+  },
+  {
+   "contig": "SRR39247015_77442",
+   "genes": [
+    [
+     "NU4M_ACACA",
+     3
+    ]
+   ],
+   "top": "ATA/ATG",
+   "gain": 96.0,
+   "next": "TAA/TAG",
+   "next_gain": 83.0,
+   "used": 6
+  },
+  {
+   "contig": "SRR39247015_204519",
+   "genes": [
+    [
+     "COX1_ACACA",
+     5
+    ]
+   ],
+   "top": "TGA/TGG",
+   "gain": 163.0,
+   "next": "AAA/AAG",
+   "next_gain": 145.0,
+   "used": 7
+  },
+  {
+   "contig": "SRR39247015_135037",
+   "genes": [
+    [
+     "COX1_DICDI",
+     8
+    ]
+   ],
+   "top": "TTA/TTG",
+   "gain": 150.0,
+   "next": "CTA/CTG",
+   "next_gain": 134.0,
+   "used": 8
+  }
+ ]
+}

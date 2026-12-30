@@ -1,0 +1,260 @@
+{
+ "contigs_read": 102,
+ "genes": 460,
+ "contigs_with_shifted_genes": 15,
+ "contigs_showing": {},
+ "each_triplet": {
+  "TCT": {
+   "used": 0,
+   "adds": 0,
+   "verdict": "not judged"
+  },
+  "TCC": {
+   "used": 0,
+   "adds": 0,
+   "verdict": "not judged"
+  }
+ },
+ "verdict": "not reproduced",
+ "showing": {},
+ "rows": [
+  {
+   "contig": "SRR31990051_41107",
+   "genes": [
+    [
+     "COX1_ACACA",
+     22
+    ],
+    [
+     "NU2M_ACACA",
+     8
+    ]
+   ],
+   "top": "TGA/TGG",
+   "gain": 529.0,
+   "next": "ATA/ATG",
+   "next_gain": 477.0,
+   "used": 15
+  },
+  {
+   "contig": "SRR31990051_134388",
+   "genes": [
+    [
+     "COX1_ACACA",
+     22
+    ]
+   ],
+   "top": "TGA/TGG",
+   "gain": 344.0,
+   "next": "CTA/CTG",
+   "next_gain": 320.0,
+   "used": 9
+  },
+  {
+   "contig": "SRR31990051_254726",
+   "genes": [
+    [
+     "COX1_ACACA",
+     21
+    ]
+   ],
+   "top": "TGA/TGG",
+   "gain": 343.0,
+   "next": "ATA/ATG",
+   "next_gain": 257.0,
+   "used": 9
+  },
+  {
+   "contig": "SRR31990051_19536",
+   "genes": [
+    [
+     "COX1_ACACA",
+     8
+    ],
+    [
+     "NU4M_ACACA",
+     8
+    ]
+   ],
+   "top": "GGT/GGC",
+   "gain": 344.0,
+   "next": "GTA/GTG",
+   "next_gain": 342.0,
+   "used": 14
+  },
+  {
+   "contig": "SRR31990051_43209",
+   "genes": [
+    [
+     "NU5M_ACACA",
+     3
+    ]
+   ],
+   "top": "AAA/AAG",
+   "gain": 114.0,
+   "next": "TTA/TTG",
+   "next_gain": 88.0,
+   "used": 4
+  },
+  {
+   "contig": "SRR31990051_96090",
+   "genes": [
+    [
+     "ATPA_ACACA",
+     4
+    ]
+   ],
+   "top": "ATT/ATC",
+   "gain": 105.0,
+   "next": "AAT/AAC",
+   "next_gain": 85.0,
+   "used": 4
+  },
+  {
+   "contig": "SRR31990051_106520",
+   "genes": [
+    [
+     "CYB_ACACA",
+     12
+    ],
+    [
+     "NU4M_ACACA",
+     4
+    ],
+    [
+     "NU5M_DICDI",
+     7
+    ],
+    [
+     "NU1M_DICDI",
+     4
+    ]
+   ],
+   "top": "TGA/TGG",
+   "gain": 571.0,
+   "next": "TTA/TTG",
+   "next_gain": 402.0,
+   "used": 18
+  },
+  {
+   "contig": "SRR31990051_1116607",
+   "genes": [
+    [
+     "CYB_ACACA",
+     8
+    ]
+   ],
+   "top": "TGA/TGG",
+   "gain": 154.0,
+   "next": "CTA/CTG",
+   "next_gain": 121.0,
+   "used": 5
+  },
+  {
+   "contig": "SRR31990051_69979",
+   "genes": [
+    [
+     "RM02_RECAM",
+     4
+    ],
+    [
+     "RM16_ACACA",
+     4
+    ]
+   ],
+   "top": "TGA/TGG",
+   "gain": 184.0,
+   "next": "AGA/AGG",
+   "next_gain": 154.0,
+   "used": 4
+  },
+  {
+   "contig": "SRR31990051_101314",
+   "genes": [
+    [
+     "COX3_ACACA",
+     10
+    ],
+    [
+     "ATP6_ACACA",
+     7
+    ]
+   ],
+   "top": "TTA/TTG",
+   "gain": 284.0,
+   "next": "TAA/TAG",
+   "next_gain": 206.0,
+   "used": 12
+  },
+  {
+   "contig": "SRR31990051_850449",
+   "genes": [
+    [
+     "COX3_ACACA",
+     6
+    ]
+   ],
+   "top": "CTA/CTG",
+   "gain": 87.0,
+   "next": "TGA/TGG",
+   "next_gain": 87.0,
+   "used": 2
+  },
+  {
+   "contig": "SRR31990051_229956",
+   "genes": [
+    [
+     "NU4M_DICDI",
+     6
+    ]
+   ],
+   "top": "CCT/CCC",
+   "gain": 245.0,
+   "next": "TGA/TGG",
+   "next_gain": 199.0,
+   "used": 10
+  },
+  {
+   "contig": "SRR31990051_38503",
+   "genes": [
+    [
+     "NDUS1_ACACA",
+     7
+    ]
+   ],
+   "top": "TTA/TTG",
+   "gain": 266.0,
+   "next": "TAA/TAG",
+   "next_gain": 249.0,
+   "used": 10
+  },
+  {
+   "contig": "SRR31990051_2452838",
+   "genes": [
+    [
+     "ATP6_DICDI",
+     6
+    ]
+   ],
+   "top": "AAT/AAC",
+   "gain": 128.0,
+   "next": "CTA/CTG",
+   "next_gain": 113.0,
+   "used": 5
+  },
+  {
+   "contig": "SRR31990051_11287",
+   "genes": [
+    [
+     "NU4M_ACACA",
+     4
+    ]
+   ],
+   "top": "TAA/TAG",
+   "gain": 83.0,
+   "next": "ATT/ATC",
+   "next_gain": 78.0,
+   "used": 2
+  }
+ ]
+}
