@@ -1,0 +1,7 @@
+contigs_read 887
+genes 1383
+contigs_with_shifted_genes 41
+contigs_showing {}
+each_triplet {'TCT': {'used': 0, 'adds': 0, 'verdict': 'not judged'}, 'TCC': {'used': 0, 'adds': 0, 'verdict': 'not judged'}}
+verdict not reproduced
+showing {}
