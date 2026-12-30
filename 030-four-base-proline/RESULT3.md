@@ -2,7 +2,7 @@
 
 | Trial | Data | Rule | Verdict |
 |---|---|---|---|
-| 30 | one contig, species 2 | TCT and TCC both top of 64 | not reproduced (TCC does not occur in it) |
+| 30 | one contig, species 2 | TCT and TCC both top of 64 | not reproduced (TCC is not used in the genes that could be read) |
 | 30b | ERR13828567, SRR35862876 | all contigs of a run pooled | not reproduced, in both (TGA, from other organisms, is on top) |
 | **30c** | **SRR35862876** | one contig at a time | **reproduced for TCT; TCC not judged** |
 

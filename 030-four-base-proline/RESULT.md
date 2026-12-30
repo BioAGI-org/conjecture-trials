@@ -12,7 +12,7 @@
 ## After the fact (does not change the verdict)
 From `explore.py`, in the six genes that read with two frameshifts or fewer:
 - All 15 four-base codons used start with TCT. 13 line up with proline in the reference.
-- TCC is not read at all in these genes, as three bases or four. This contig is 32% GC.
+- TCC is not read at all in these genes, as three bases or four. (The letters TCC are in the contig many times, but not as a codon in these genes.) This contig is 32% GC.
 - So the TCT half of the claim looks strong here, and the TCC half was not tested.
 
 The fault is in the marks: they asked about TCC without first asking whether it occurs. The next trial should judge a triplet only if it occurs often enough, and must use sequence not yet looked at.

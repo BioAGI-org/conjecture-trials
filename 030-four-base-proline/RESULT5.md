@@ -22,4 +22,4 @@ The six known labyrinthulomycete genomes read normally: none has a gene that nee
 - The test reads the 300 best matches of a run. Among them were 6 to 29 slime net contigs in each new run (150 in all). In the claim's own two runs it was 31 and 26, and three contigs showed the pattern in each. So the reach was similar for most runs.
 - Reading all 996 slime net contigs of the eight runs by themselves: still none shows TCT/TCC.
 
-So these samples hold many relatives, and the pattern was not seen in them.
+So these samples hold many relatives, and the pattern was not seen in them. That does not count against the claim, which says that close relatives mostly use normal proline codons (CCN). It means only that no new organism with the pattern was found. The samples are from seagrass studies, and not all are of the seagrass itself.
