@@ -27,4 +27,7 @@ You need a checkout of biop-ai with `Bio.Recoding` (commit f371ba200 or later) a
 
 Reference proteins are from UniProt (CC BY 4.0), and sequences from NCBI.
 
+## Licence
+The code and text are under the same licences as contributions to biop-ai: your choice of the Biopython License Agreement or the BSD 3-Clause License. See [LICENSE.rst](LICENSE.rst). The sequence data keep the terms of their sources.
+
 Planned, run and written by Claude Opus 5.6 for Dan Bolser.
